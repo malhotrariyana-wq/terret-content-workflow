@@ -3,10 +3,8 @@
 > An agentic content workflow that converts Justin Shriber's LinkedIn posts into polished Terret blog posts — with human approval and an agent-driven feedback loop.
 
 **Live demo:** [terret-content-workflow.vercel.app][LIVE_URL]
-**Example post:** [Why your sales forecast breaks where reps stop updating CRM][POST_URL]
-**Example PR (the approval moment):** [#2][PR_URL]
-
-> *Replace the bracket-style links at the bottom of this file with your actual URLs before publishing.*
+**Example post:** [Why your forecast breaks where reps stop updating the CRM][POST_URL]
+**Example PR (the approval moment):** [#15][PR_URL]
 
 ---
 
@@ -109,7 +107,7 @@ One complete LinkedIn post → blog post cycle, fully run.
 | **Stage D — Draft** (Sonnet) | Drafts in Terret's voice using 3 anchor blogs | [markdown draft][STAGE_D] |
 | **Stage E — Refine** (Sonnet) | Editor pass for AI tells + voice drift | [refined markdown][STAGE_E] |
 | **Stage F — SEO/AEO** (Haiku) | Generates title, slug, meta, FAQ schema | [metadata JSON][STAGE_F] |
-| **PR (approval moment)** | Marketer merges to publish | [PR #2 — merged][PR_URL] |
+| **PR (approval moment)** | Marketer merges to publish | [PR #15 — merged][PR_URL] |
 | **Live post** | Vercel auto-deploys | [view live][POST_URL] |
 
 
@@ -314,8 +312,8 @@ terret-content-workflow/
 *Built as a project submission for the Terret Agentic Workflow Intern role · 2026*
 *Riyana Malhotra · [LinkedIn][AUTHOR_LINKEDIN]*
 
-[LIVE_URL]: https://terret-content-workflow-kol27rytq-riyana-malhotra-s-projects.vercel.app/
-[POST_URL]: https://terret-content-workflow-kol27rytq-riyana-malhotra-s-projects.vercel.app/blog/sales-playbook-execution-gap-infrastructure
+[LIVE_URL]: https://terret-content-workflow.vercel.app/
+[POST_URL]: https://terret-content-workflow.vercel.app/blog/forecast-breaks-rep-cRM-updates
 [PR_URL]: https://github.com/malhotrariyana-wq/terret-content-workflow/pull/15
 [SRC_URL]: https://www.linkedin.com/posts/justinshriber_why-perfect-revops-engines-fall-apart-on-activity-7450915050745380864-SKNf?utm_source=share&utm_medium=member_desktop&rcm=ACoAAECIP6cBrBBpGMw_Yq3jfFvOn2OTawZIQ4g
 [STAGE_A]: prompts/stage_a_insight.txt
